@@ -1989,3 +1989,41 @@ a.instacare_cta .cta_icon { left: 5px; right: auto; }
 }
 /* Preserve the centred label on the full-width homepage hero action. */
 .home_page .care_hero_content > a.care_hero_button { padding-inline: 62px; }
+
+/* Black arrow tile for the homepage's dark How It Works section. */
+.home_consultation a.instacare_cta .cta_icon {
+    background: #000;
+    color: #fff;
+    box-shadow: 1px 1px 8px rgba(0,0,0,.2);
+}
+
+.step_art.step_art_screenshot { background: transparent; padding: 0; aspect-ratio: auto; max-height: none; }
+.step_art_screenshot img { display: block; width: 100%; height: auto; max-height: 740px; object-fit: contain; }
+
+/* Availability labels for the public pre-launch website. */
+.launch_badge {
+    display: inline-block;
+    padding: 4px 7px;
+    margin-left: 4px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 9px;
+    font-weight: 650;
+    line-height: 1.2;
+    vertical-align: middle;
+    white-space: nowrap;
+    opacity: .8;
+}
+.launch_availability {
+    margin: 22px 0 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+    color: inherit;
+    opacity: .8;
+}
+.page_intro > .launch_availability:last-child { font-size: 12px; margin-top: 22px; color: inherit; }
+@media (min-width: 801px) and (max-width: 1100px) {
+    .desktop_nav_items_container { gap: 16px; }
+    .desktop_nav_item { font-size: 12px; }
+}
