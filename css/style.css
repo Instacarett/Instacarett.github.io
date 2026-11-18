@@ -1952,3 +1952,40 @@ a.consultation_button_secondary.instacare_cta .cta_icon {
 @media (prefers-reduced-transparency: reduce) {
     .doctor_intro_animation .doctor_benefits article { background: #23465e; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+/* Transparent unfolding app preview, sized like the Limework hero media. */
+.instacare_duo_animation { display: block; width: 100%; }
+.home_page .care_hero_glass .care_hero_consultation:has(.instacare_duo_animation) { max-width: 680px; }
+.instacare_duo_animation img { width: 100%; height: auto; object-fit: contain; background: transparent; }
+
+/* Emphasise instant care and give the homepage action the full copy width. */
+.care_hero_description .hero_instantly { color: #2596be; font-weight: 800; }
+.home_page .care_hero_content > a.care_hero_button { width: 100%; }
+
+/* A taller hero CTA with centred text and a left-hand expanding arrow. */
+.home_page .care_hero_content > a.care_hero_button {
+    min-height: 62px;
+    padding: 14px 62px;
+    justify-content: center;
+    text-align: center;
+}
+.home_page .care_hero_button .cta_icon {
+    left: 5px;
+    right: auto;
+    width: 48px;
+}
+@media (hover: hover) {
+    .home_page .care_hero_button:hover .cta_icon { width: calc(100% - 10px); }
+}
+
+/* All animated CTA arrow tiles start and expand from the left. */
+a.instacare_cta.instacare_cta {
+    padding-left: 62px;
+    padding-right: 20px;
+}
+a.instacare_cta .cta_icon { left: 5px; right: auto; }
+@media (max-width: 440px) {
+    .consultation_actions > a.instacare_cta { padding-left: 46px; padding-right: 12px; }
+}
+/* Preserve the centred label on the full-width homepage hero action. */
+.home_page .care_hero_content > a.care_hero_button { padding-inline: 62px; }

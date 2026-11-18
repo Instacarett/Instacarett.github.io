@@ -42,7 +42,7 @@
 
     <div class="desktop_nav_container">
         <nav class="desktop_nav" aria-label="Main navigation">
-            <a class="desktop_nav_logo_link" href="/" aria-label="instacare home"><img class="desktop_nav_logo" src="images/instacare%20logo%20horizontal%20transparent.png" alt="instacare"></a>
+            <a class="desktop_nav_logo_link" href="/" aria-label="instacare home"><img class="desktop_nav_logo" src="images/instacare%20black%20logo%20horizontal.png" data-logo-dark="images/instacare%20black%20logo%20horizontal.png" data-logo-light="images/instacare%20white%20logo%20horizontal.png" alt="instacare"></a>
             <div class="desktop_nav_items_container">
                 <a href="/how_it_works/" class="desktop_nav_item">HOW IT WORKS</a>
                 <a href="/doctors/" class="desktop_nav_item">DOCTOR SIGN UP</a>
@@ -57,7 +57,7 @@
         </button>
         <div class="mobile_nav_backdrop" id="mobile_nav_backdrop"></div>
         <nav class="mobile_nav_menu" id="nav_side_holder" aria-label="Mobile navigation">
-            <a class="mobile_nav_logo_link" href="/" aria-label="instacare home"><img class="mobile_nav_logo" src="images/instacare%20logo%20horizontal%20transparent.png" alt="instacare"></a>
+            <a class="mobile_nav_logo_link" href="/" aria-label="instacare home"><img class="mobile_nav_logo" src="images/instacare%20black%20logo%20horizontal.png" data-logo-dark="images/instacare%20black%20logo%20horizontal.png" data-logo-light="images/instacare%20white%20logo%20horizontal.png" alt="instacare"></a>
             <a class="mobile_nav_item" href="/how_it_works/">HOW IT WORKS</a>
             <a class="mobile_nav_item" href="/services/">SERVICES</a>
             <a class="mobile_nav_item" href="/doctors/">DOCTORS</a>
@@ -73,21 +73,23 @@
     <section class="care_hero" aria-labelledby="care-hero-title">
         <div class="care_hero_glass">
         <div class="care_hero_visual care_hero_consultation">
-            <img src="images/consultation-placeholder.png" width="1328" height="1362" alt="Illustrative doctor video consultation with an appointment calendar and follow-up messages">
+            <picture class="instacare_duo_animation">
+                <source media="(prefers-reduced-motion: reduce)" srcset="images/ss/instacare-duo-still.webp">
+                <img src="images/ss/instacare-duo-unfold.webp" width="1272" height="946" fetchpriority="high" alt="instacare app on a folding phone unfolding to show available doctors">
+            </picture>
         </div>
         <div class="care_hero_content">
-            <img class="care_hero_logo" src="images/instacare%20logo%20horizontal%20transparent.png" alt="instacare">
             <h1 id="care-hero-title">Feeling <span>sick ?</span></h1>
             <div class="care_hero_annotation">
                 <span>and waste money in transportation</span>
             </div>
             <p class="care_hero_description">
-                Why wait days in a local hospital
+                Don't wait days in a local hospital
                 <span class="care_hero_insertion"><svg viewBox="0 0 28 22" fill="none" aria-hidden="true"><path d="M3 20 Q7 8 11 3 Q18 7 25 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                 when you can get trusted medical advice from experienced doctors and emerging medical talent,
-                <span>instantly.</span>
+                <strong class="hero_instantly">instantly.</strong>
             </p>
-            <a class="instacare_cta care_hero_button" href="https://www.instagram.com/instacarett/" target="_blank" rel="noopener noreferrer"><span class="cta_label">Get Help Now</span><span class="cta_icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+            <a class="instacare_cta care_hero_button" href="https://www.instagram.com/instacarett/" target="_blank" rel="noopener noreferrer"><span class="cta_label">See A Doctor Now</span><span class="cta_icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
         </div>
     </section>
@@ -155,7 +157,7 @@
 
     <div class="footer">
         <div class="flex3_container" id="download">
-            <img loading="lazy" decoding="async" class="footer_logo" src="images/instacare%20logo%20horizontal%20transparent.png" alt="instacare">
+            <img loading="lazy" decoding="async" class="footer_logo" src="images/instacare%20white%20logo%20horizontal.png" alt="instacare">
             <p class="tagline">Healthcare but, instantly</p>
             <p class="social_info"><a href="https://www.instagram.com/instacarett/" target="_blank" rel="noopener noreferrer">FOLLOW US ON SOCIALS</a></p>
             <div class="social_icon_holder">

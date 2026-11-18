@@ -34,6 +34,13 @@
                 if (value !== null) { light = value; break; }
             }
             root.dataset.contrast = light < 0.35 ? 'light' : 'dark';
+            const logo = root === nav ? nav.querySelector('.desktop_nav_logo') : root.querySelector('.mobile_nav_logo');
+            if (logo) {
+                const useWhite = root.dataset.contrast === 'light' &&
+                    !(root.classList.contains('mobile_nav_menu') && matchMedia('(prefers-reduced-transparency: reduce)').matches);
+                const source = useWhite ? logo.dataset.logoLight : logo.dataset.logoDark;
+                if (source && logo.getAttribute('src') !== source) logo.setAttribute('src', source);
+            }
         });
     }
     function schedule() {
