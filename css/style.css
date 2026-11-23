@@ -1484,7 +1484,7 @@ a{
 .care_stats .care_stats_grid dd { color: #fff; }
 .care_stats .care_stats_grid dt { color: #e0edf5; }
 .care_stats .care_stats_grid > div + div { border-color: rgba(255,255,255,.22); }
-.care_stats .consultation_support_glass > #care-stats-note { margin: 28px auto 0; font-size: 11px; color: #cfdee8; }
+.care_stats .consultation_support_glass > #care-stats-note { margin: 28px auto 0; font-size: 11px; color: #c4cbd0; text-align: center; line-height: 1.6; max-width: 760px; }
 @media (max-width: 600px) {
     .care_stats.consultation_support { padding: 36px 20px; }
     .care_stats .consultation_support_glass { padding: 32px 20px; }
@@ -1512,7 +1512,7 @@ a{
 .home_consultation .consultation_content > h2 span { color: #2596be; }
 .home_consultation .consultation_intro,
 .home_consultation .consultation_steps p { color: #c5d3dc; }
-.home_consultation .consultation_launch_note { color: #a9bdc9; }
+.home_consultation .consultation_launch_note { color: #a9bdc9; text-align: center; }
 .home_consultation .consultation_button_secondary { background: transparent; border-color: #617885; color: #fff; }
 .home_consultation .consultation_button_secondary:hover { background: #1d4e89; }
 
