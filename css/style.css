@@ -2027,3 +2027,16 @@ a.instacare_cta .cta_icon { left: 5px; right: auto; }
     .desktop_nav_items_container { gap: 16px; }
     .desktop_nav_item { font-size: 12px; }
 }
+
+/* Compact analytics controls on the policies page. */
+.legal_policy_cards { padding-bottom: 0; }
+.page_plain.analytics_settings { padding: 64px 28px; }
+.analytics_settings .analytics_preferences { margin-top: 0; }
+.analytics_settings .analytics_preferences_row { padding: 0; gap: 24px; }
+.analytics_preferences_copy { flex: 1; min-width: 0; }
+.analytics_preferences_copy #analytics-helper { margin: 6px 0 0; color: #526570; font-size: 13px; font-weight: 400; line-height: 1.6; }
+.analytics_settings .analytics_switch { flex-shrink: 0; }
+@media (max-width: 700px) {
+    .page_plain.analytics_settings { padding: 52px 24px; }
+    .analytics_settings .analytics_preferences_row { gap: 16px; }
+}

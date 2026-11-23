@@ -1,7 +1,7 @@
 (function () {
     const CONSENT_KEY = 'instacare_analytics_consent_v1';
-    // Leave empty until instacare has its own analytics property.
-    const GOOGLE_ANALYTICS_ID = '';
+    // Instacare GA4 web stream; loaded only after analytics consent.
+    const GOOGLE_ANALYTICS_ID = 'G-RXT9DTT199';
 
     const CONSENT_COOKIE = 'instacare_analytics_allowed';
     const cookieOptions = '; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
@@ -112,7 +112,7 @@
         '<p class="cookie_banner_title"><svg class="cookie_banner_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.8 13A9 9 0 1 1 11 3.1a4 4 0 0 0 4.9 4.8 4 4 0 0 0 4.9 5.1Z"/><circle cx="8" cy="9" r="1"/><circle cx="7" cy="15" r="1"/><circle cx="13" cy="16" r="1"/><circle cx="12" cy="11" r=".7"/></svg><span>Your Privacy Matters</span></p>',
         '<button class="cookie_banner_toggle" type="button" aria-expanded="false" aria-controls="cookie-banner-description" aria-label="Expand cookie description"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>',
         '</div>',
-        '<p id="cookie-banner-description" hidden>instacare has not enabled Google Analytics. No analytics tracking runs on this site. You can save your cookie preference below and review it on the Legal &amp; Policies page.</p>',
+        '<p id="cookie-banner-description" hidden>With your permission, instacare uses Google Analytics to understand how visitors use this website. Analytics loads only after you accept. You can decline using the close button and review your choice on the Legal &amp; Policies page.</p>',
         '<a href="/legal/">Cookies &amp; Privacy Details</a>',
         '</div>',
         '<div class="cookie_banner_actions">',
@@ -207,7 +207,6 @@
     document.querySelectorAll('[data-analytics-toggle]').forEach(function (toggle) {
         toggle.addEventListener('click', function () {
             applyChoice(consentChoice === 'accepted' ? 'declined' : 'accepted');
-            if (consentChoice === 'declined') showBanner(false);
         });
     });
     syncToggle();
