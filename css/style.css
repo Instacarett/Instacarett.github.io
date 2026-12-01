@@ -2040,3 +2040,6 @@ a.instacare_cta .cta_icon { left: 5px; right: auto; }
     .page_plain.analytics_settings { padding: 52px 24px; }
     .analytics_settings .analytics_preferences_row { gap: 16px; }
 }
+
+/* Equal spacing around the About page cards. */
+.page_cards.about_cards { padding-block: 46px; }
