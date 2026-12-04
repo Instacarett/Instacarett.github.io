@@ -195,7 +195,7 @@
             badge.classList.toggle('policy_status_disabled', !enabled);
         });
         document.querySelectorAll('[data-analytics-toggle]').forEach(function (toggle) {
-            const enabled = analyticsStarted && consentChoice === 'accepted';
+            const enabled = consentChoice === 'accepted' && hasConsentCookie();
             toggle.setAttribute('aria-checked', String(enabled));
             toggle.querySelector('.analytics_switch_state').textContent = enabled ? 'On' : 'Off';
         });
@@ -209,8 +209,6 @@
             applyChoice(consentChoice === 'accepted' ? 'declined' : 'accepted');
         });
     });
-    syncToggle();
-
     document.addEventListener('click', function (event) {
         if (event.target.closest('[data-analytics-settings]')) showBanner(true);
         const link = event.target.closest('a[href]');
@@ -226,5 +224,6 @@
 
     if (hasConsentCookie()) loadAnalytics();
     else disableAnalytics();
+    syncToggle();
     if (consentChoice !== 'accepted' && consentChoice !== 'declined') showBanner(false);
 }());
